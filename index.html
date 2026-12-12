@@ -74,4 +74,44 @@
       </div>
     </section>
 
-    <section id
+    <section id="experience" class="reveal" aria-labelledby="exp-h">
+      <h2 id="exp-h">Experience and credentials</h2>
+      <ul class="timeline">
+        <li><strong>Cavite State University</strong>, Bacoor City Campus <span>Information Technology, currently studying</span></li>
+        <li><strong>Certificate of Participation: Cloud IoT Cybersecurity, Protecting the Data in Connected System</strong>, Ethel Programming Computer Programming Services <span>1-hour online webinar, September 22, 2026</span></li>
+      </ul>
+    </section>
+
+    <section id="contact" class="reveal" aria-labelledby="contact-h">
+      <h2 id="contact-h">Contact</h2>
+      <p>I'm open to internships and IT support roles. Please reach out any time.</p>
+      <ul class="contact-list">
+        <li><strong>Email</strong> <a href="mailto:itsmaykel.03@gmail.com">itsmaykel.03@gmail.com</a></li>
+        <li><strong>Phone</strong> <a href="tel:09553626544">0955 362 6544</a></li>
+      </ul>
+      <p><a class="btn primary" href="mailto:itsmaykel.03@gmail.com">Send me an email</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Michael Rey G. Bando. Source on <a href="https://github.com/m-ykel/Portfolio-">GitHub</a>.</p>
+  </footer>
+
+  <script>
+    // Fade sections in as they scroll into view.
+    (function () {
+      var items = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        items.forEach(function (el) { el.classList.add('in'); });
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.12 });
+      items.forEach(function (el) { io.observe(el); });
+    })();
+  </script>
+</body>
+</html>
