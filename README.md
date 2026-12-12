@@ -1,6 +1,6 @@
 # Michael Rey G. Bando — Portfolio
 
-A personal portfolio website built with HTML, CSS, and JavaScript and hosted on GitHub Pages.
+A responsive personal portfolio built with HTML, CSS, and JavaScript.
 
 **Live site:** https://m-ykel.github.io/Portfolio-/
 
@@ -8,26 +8,23 @@ A personal portfolio website built with HTML, CSS, and JavaScript and hosted on 
 
 - Home, projects, skills, credentials, and contact sections
 - Resume available as a PDF download
-- Cloud IoT Cybersecurity webinar certificate of participation (September 22, 2026)
-- Project section with problem, tech stack, role, live demo, and source code links
+- Two cybersecurity webinar certificates of participation with certificate previews: Cloud IoT Cybersecurity (Ethel Programming Computer Programming Services, September 22, 2026) and Cybersecurity Essentials (My Consultancy, September 20, 2026)
+- One project entry with the problem, tech stack, my role, a live demo link, and a source code link
 - Technical skills grouped by IT support, networking, cyber security, programming, front end, back end, and soft skills
-- Contact details and a suggestion/feedback form
+- Responsive navigation with a mobile menu button
+- Scroll animations with reduced-motion support
+- Skip-to-content link for keyboard users
+- Contact form that opens the visitor's email app with the message filled in
 
-## Projects
-
-### Personal Portfolio Website
-
-- **Problem:** Employers needed one place to see my skills, certificates, and contact details.
-- **Tech stack:** HTML, CSS, JavaScript, Git and GitHub, GitHub Pages
-- **My role:** I wrote all the content, customized the design, and published the site on GitHub Pages. I used an AI assistant to help set up the first layout.
+The contact form does not send messages by itself. It prepares an email in the visitor's own email app, and the visitor must press send there. The email link on the site works the same way.
 
 ## Tech
 
 - HTML
 - CSS
 - JavaScript
+- Google Fonts (Jost and Playfair Display)
 - Git and GitHub
-- GitHub Pages
 
 ## Run locally
 
@@ -35,7 +32,9 @@ This is a static site, so no install or build step is needed.
 
 Open `index.html` in your browser, or serve the folder locally:
 
-    python -m http.server 8000
+```bash
+python -m http.server 8000
+```
 
 Then visit `http://localhost:8000`.
 
@@ -45,8 +44,7 @@ The public source repository is [m-ykel/Portfolio-](https://github.com/m-ykel/Po
 
 ## Contact
 
-I'm open to internships and IT support roles.
-
 - Email: [itsmaykel.03@gmail.com](mailto:itsmaykel.03@gmail.com)
 - LinkedIn: [michael-bando](https://www.linkedin.com/in/michael-bando-ba7981312/)
 - GitHub: [m-ykel](https://github.com/m-ykel)
+- 
