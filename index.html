@@ -10,6 +10,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Playfair+Display:wght@500;600&display=swap">
   <link rel="stylesheet" href="styles.css">
+  <style>
+  .cert { display: block; max-width: 30rem; margin-top: 1rem; border: 2px solid var(--ink); transition: transform .3s ease, box-shadow .3s ease; }
+  .cert:hover { transform: translateY(-3px); box-shadow: 5px 5px 0 var(--clay); }
+  .cert img { display: block; width: 100%; height: auto; }
+  </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -79,8 +84,12 @@
       <h2 id="exp-h">Experience and credentials</h2>
       <ul class="timeline">
         <li><strong>Cavite State University</strong>, Bacoor City Campus <span>Information Technology, currently studying</span></li>
-        <li><strong>Certificate of Participation: Cloud IoT Cybersecurity, Protecting the Data in Connected System</strong>, Ethel Programming Computer Programming Services <span>1-hour online webinar, September 22, 2026</span></li>
-      </ul>
+        <li>
+  <strong>Certificate of Participation: Cloud IoT Cybersecurity, Protecting the Data in Connected System</strong>, Ethel Programming Computer Programming Services <span>1-hour online webinar, September 22, 2026</span>
+  <a class="cert" href="certificate.jpg" target="_blank" rel="noopener">
+    <img src="certificate.jpg" alt="Certificate of Participation: Cloud IoT Cybersecurity" loading="lazy">
+  </a>
+        </li>
     </section>
 
     <section id="contact" class="reveal" aria-labelledby="contact-h">
