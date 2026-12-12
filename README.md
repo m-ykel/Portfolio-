@@ -47,4 +47,3 @@ The public source repository is [m-ykel/Portfolio-](https://github.com/m-ykel/Po
 - Email: [itsmaykel.03@gmail.com](mailto:itsmaykel.03@gmail.com)
 - LinkedIn: [michael-bando](https://www.linkedin.com/in/michael-bando-ba7981312/)
 - GitHub: [m-ykel](https://github.com/m-ykel)
-- 
