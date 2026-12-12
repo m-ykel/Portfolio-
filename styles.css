@@ -57,43 +57,29 @@ h3 { font-size: 1.25rem; margin: 0 0 .5rem; }
 .btn.cream:hover { background: transparent; color: var(--bg); }
 
 /* Hero */
-.hero { display: grid; gap: 2.5rem; padding-top: 3rem; padding-bottom: 2rem; }
+.hero { padding-top: 4rem; padding-bottom: 2rem; }
 .role { font: 500 1.4rem/1.3 var(--serif); color: var(--rust); margin: 0 0 1rem; }
 .bio { max-width: 34rem; color: var(--muted); margin: 0; }
-.hero-art { aspect-ratio: 400 / 440; overflow: hidden; border: 2px solid var(--ink); clip-path: inset(0 0 0 0); }
-.hero-art svg { display: block; width: 100%; height: 100%; }
-.s1 { animation: sway 9s ease-in-out infinite; }
-.s2 { animation: sway 11s ease-in-out -3s infinite reverse; }
-.s5 { animation: sway 8s ease-in-out -2s infinite; }
-.fringe { transform-origin: 50% 330px; animation: swing 6s ease-in-out infinite; }
-@keyframes sway { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(5px, -7px); } }
-@keyframes swing { 0%, 100% { transform: skewX(0deg); } 50% { transform: skewX(2.5deg); } }
-@media (min-width: 48rem) { .hero { grid-template-columns: 1.1fr 1fr; align-items: center; } }
-
 .hero-text > * { animation: rise .9s cubic-bezier(.2,.7,.2,1) both; }
 .hero-text > :nth-child(2) { animation-delay: .12s; }
 .hero-text > :nth-child(3) { animation-delay: .24s; }
 .hero-text > :nth-child(4) { animation-delay: .36s; }
-.hero-art { animation: wipe 1.2s cubic-bezier(.2,.7,.2,1) .2s both; }
 @keyframes rise { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
-@keyframes wipe { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 0 0); } }
 
 /* Cards: square, bold brown outline */
-.project, .skill-grid > div, .timeline li { background: var(--paper); border: 2px solid var(--ink); transition: transform .3s ease, box-shadow .3s ease; }
-.project:hover, .skill-grid > div:hover, .timeline li:hover { transform: translateY(-5px); box-shadow: 6px 6px 0 var(--clay); }
+.project, .timeline li { background: var(--paper); border: 2px solid var(--ink); transition: transform .3s ease, box-shadow .3s ease; }
+.project:hover, .timeline li:hover { transform: translateY(-5px); box-shadow: 6px 6px 0 var(--clay); }
 .project { padding: 1.75rem; }
 dl { margin: 0 0 .5rem; display: grid; grid-template-columns: 1fr; gap: .15rem; }
 dt { font-weight: 500; margin-top: .7rem; }
 dd { margin: 0; color: var(--muted); }
 @media (min-width: 40rem) { dl { grid-template-columns: 8rem 1fr; gap: .7rem 1rem; } dt, dd { margin-top: 0; } }
 
-.skill-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.25rem; }
-.skill-grid > div { padding: 0 1.4rem 1.4rem; overflow: hidden; }
-.skill-grid > div::before { content: ""; display: block; height: .7rem; margin: 0 -1.4rem 1.2rem; background: var(--rust); }
-.skill-grid > div:nth-child(4n+2)::before { background: var(--ochre); }
-.skill-grid > div:nth-child(4n+3)::before { background: var(--clay); }
-.skill-grid > div:nth-child(4n)::before { background: var(--lav); }
-.skill-grid p { margin: 0; color: var(--muted); }
+.skill-box { background: var(--paper); border: 2px solid var(--ink); border-top: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.5rem 2rem; padding: 2rem 1.6rem 1.8rem; position: relative; }
+.skill-box::before { content: ""; position: absolute; left: -2px; right: -2px; top: 0; height: .8rem; background: linear-gradient(90deg, var(--rust) 25%, var(--ochre) 25% 50%, var(--clay) 50% 75%, var(--lav) 75%); border: 2px solid var(--ink); border-bottom: 0; }
+.skill-box { padding-top: 2.6rem; }
+.skill h3 { margin-bottom: .3rem; }
+.skill p { margin: 0; color: var(--muted); }
 
 .timeline { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.25rem; }
 .timeline li { padding: 1.3rem 1.5rem; }
@@ -106,25 +92,25 @@ dd { margin: 0; color: var(--muted); }
 .contact-list strong { display: inline-block; min-width: 5rem; font-weight: 500; }
 .contact-card a:not(.btn) { color: var(--bg); }
 
+.msg-form { margin-top: 2.5rem; padding-top: 2rem; border-top: 1px solid rgba(237,232,224,.35); display: grid; gap: 1rem; max-width: 34rem; }
+.msg-form h3 { margin: 0; }
+.msg-form label { display: grid; gap: .35rem; font-weight: 400; }
+.msg-form input, .msg-form select, .msg-form textarea { font: inherit; color: var(--ink); background: var(--bg); border: 2px solid var(--bg); border-radius: 0; padding: .7rem .8rem; width: 100%; }
+.msg-form input:focus, .msg-form select:focus, .msg-form textarea:focus { outline: 3px solid var(--ochre); outline-offset: 2px; }
+.msg-form button { justify-self: start; cursor: pointer; font: inherit; }
+.note { margin: 0; min-height: 1.5rem; }
+
 footer { padding-top: 3rem; padding-bottom: 2.5rem; color: var(--muted); }
 
 /* Scroll animation (only when JavaScript is on) */
 .js .reveal { opacity: 0; transform: translateY(30px); transition: opacity .8s ease, transform .8s ease; }
 .js .reveal.in { opacity: 1; transform: none; }
-.js .reveal.in .skill-grid > div, .js .reveal.in .timeline li { animation: pop .7s cubic-bezier(.2,.7,.2,1) backwards; }
-.js .reveal.in .skill-grid > div:nth-child(1), .js .reveal.in .timeline li:nth-child(1) { animation-delay: .1s; }
-.js .reveal.in .skill-grid > div:nth-child(2), .js .reveal.in .timeline li:nth-child(2) { animation-delay: .2s; }
-.js .reveal.in .skill-grid > div:nth-child(3) { animation-delay: .3s; }
-.js .reveal.in .skill-grid > div:nth-child(4) { animation-delay: .4s; }
-.js .reveal.in .skill-grid > div:nth-child(5) { animation-delay: .5s; }
-.js .reveal.in .skill-grid > div:nth-child(6) { animation-delay: .6s; }
-.js .reveal.in .skill-grid > div:nth-child(7) { animation-delay: .7s; }
-.js .reveal.in .skill-grid > div:nth-child(8) { animation-delay: .8s; }
+.js .reveal.in .skill, .js .reveal.in .timeline li { animation: pop .7s cubic-bezier(.2,.7,.2,1) backwards; }
 @keyframes pop { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .s1, .s2, .s5, .fringe, .hero-text > *, .hero-art { animation: none; }
+  .hero-text > * { animation: none; }
   .js .reveal { opacity: 1; transform: none; transition: none; }
-  .js .reveal.in .skill-grid > div, .js .reveal.in .timeline li { animation: none; }
+  .js .reveal.in .skill, .js .reveal.in .timeline li { animation: none; }
 }
