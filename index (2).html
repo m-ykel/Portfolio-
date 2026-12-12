@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Michael Rey G. Bando | IT Support</title>
+  <meta name="description" content="Portfolio of Michael Rey G. Bando, IT Support. Projects, skills, certificates, and contact details.">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav aria-label="Main">
+      <a class="brand" href="#top">Michael Bando</a>
+      <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Credentials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <span class="blob b1" aria-hidden="true"></span>
+      <span class="blob b2" aria-hidden="true"></span>
+      <span class="blob b3" aria-hidden="true"></span>
+      <div class="hero-inner">
+        <h1>Michael Rey G. Bando</h1>
+        <p class="role">IT Support</p>
+        <p class="bio">Hi, I'm Michael Rey Bando. I am a hardworking professional who can handle many tasks at the same time without losing quality. I have strong hard skills and I keep learning to get better every day. I work well with others, and I am good at communicating, so ideas and tasks are always clear to everyone. I am ready to help your team and deliver good results.</p>
+        <p class="links">
+          <a class="btn" href="https://github.com/m-ykel">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/michael-bando-ba7981312/">LinkedIn</a>
+          <a class="btn primary" href="resume.pdf">Resume (PDF)</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="projects" class="reveal" aria-labelledby="projects-h">
+      <h2 id="projects-h">Projects</h2>
+      <article class="project">
+        <h3>Personal Portfolio Website</h3>
+        <dl>
+          <dt>Problem</dt>
+          <dd>I needed one place where employers can see my skills, certificates, and contact details.</dd>
+          <dt>Tech stack</dt>
+          <dd>HTML, CSS, JavaScript, Git and GitHub, GitHub Pages</dd>
+          <dt>My role</dt>
+          <dd>I wrote all the content, customized the design, and published the site on GitHub Pages. I used an AI assistant to help set up the first layout.</dd>
+        </dl>
+        <p class="links">
+          <a href="https://m-ykel.github.io/Portfolio-/">Live demo</a>
+          <a href="https://github.com/m-ykel/Portfolio-">Source code</a>
+        </p>
+      </article>
+    </section>
+
+    <section id="skills" class="reveal" aria-labelledby="skills-h">
+      <h2 id="skills-h">Technical skills</h2>
+      <!-- Keep only the skills you really know. -->
+      <div class="skill-grid">
+        <div><h3>IT Support</h3><p>Windows troubleshooting, software installation, basic hardware repair, user support</p></div>
+        <div><h3>Networking</h3><p>Wi-Fi and router setup, IP addresses, basic network troubleshooting</p></div>
+        <div><h3>Cyber Security</h3><p>Safe password practices, phishing awareness, malware basics, IoT and cloud data protection basics</p></div>
+        <div><h3>Programming languages</h3><p>Java, Python, CSS</p></div>
+        <div><h3>Front end</h3><p>HTML, CSS, responsive design</p></div>
+        <div><h3>Back end</h3><p>Java, Python</p></div>
+        <div><h3>Tools</h3><p>Microsoft Office, Google Workspace, Git, GitHub</p></div>
+        <div><h3>Soft skills</h3><p>Teamwork, communication, multitasking</p></div>
+      </div>
+    </section>
+
+    <section id="experience" class="reveal" aria-labelledby="exp-h">
+      <h2 id="exp-h">Experience and credentials</h2>
+      <ul class="timeline">
+        <li><strong>Cavite State University</strong>, Bacoor City Campus <span>Information Technology, currently studying</span></li>
+        <li><strong>Certificate of Participation: Cloud IoT Cybersecurity, Protecting the Data in Connected System</strong>, Ethel Programming Computer Programming Services <span>1-hour online webinar, September 22, 2026</span></li>
+      </ul>
+    </section>
+
+    <section id="contact" class="reveal" aria-labelledby="contact-h">
+      <h2 id="contact-h">Contact</h2>
+      <p>I'm open to internships and IT support roles. Please reach out any time.</p>
+      <ul class="contact-list">
+        <li><strong>Email</strong> <a href="mailto:itsmaykel.03@gmail.com">itsmaykel.03@gmail.com</a></li>
+        <li><strong>Phone</strong> <a href="tel:09553626544">0955 362 6544</a></li>
+      </ul>
+      <p><a class="btn primary" href="mailto:itsmaykel.03@gmail.com">Send me an email</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Michael Rey G. Bando. Source on <a href="https://github.com/m-ykel/Portfolio-">GitHub</a>.</p>
+  </footer>
+
+  <script>
+    // Fade sections in as they scroll into view.
+    (function () {
+      var items = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        items.forEach(function (el) { el.classList.add('in'); });
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.12 });
+      items.forEach(function (el) { io.observe(el); });
+    })();
+  </script>
+</body>
+</html>
